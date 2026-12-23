@@ -1,328 +1,97 @@
 [
   {
     "id": "biofashion",
-    "number": "01",
     "name": "Accesorios Biofashion",
-    "shortName": "BIOFASHION",
+    "logo": "logos/biofashion.webp",
+    "manual": "manuales/biofashion.webp",
     "category": "Diseño y accesorios",
     "subtitle": "Joyería artesanal inspirada en la naturaleza",
-    "logo": "logos/biofashion.webp",
-    "brandColor": "#155744",
-    "essence": "Marca de joyería artesanal que crea piezas únicas inspiradas en la naturaleza, utilizando elementos como alas de mariposa encapsuladas en resina.",
-    "value": "Piezas artesanales con inspiración natural y una presentación visual vinculada a la biodiversidad.",
-    "palette": [
-      {
-        "name": "Verde profundo",
-        "hex": "#155744"
-      },
-      {
-        "name": "Azul",
-        "hex": "#35A002"
-      },
-      {
-        "name": "Dorado",
-        "hex": "#D54546"
-      },
-      {
-        "name": "Violeta",
-        "hex": "#8055A6"
-      },
-      {
-        "name": "Rosa claro",
-        "hex": "#E5C6A7"
-      }
-    ],
-    "typography": [
-      {
-        "name": "Lora",
-        "use": "Títulos y encabezados"
-      },
-      {
-        "name": "Lato",
-        "use": "Textos, descripciones y usos digitales"
-      }
-    ],
-    "graphics": "Alas de mariposa, hojas y formas orgánicas vinculadas a la naturaleza.",
-    "photography": "Fotografía de producto real, fondos neutros o naturales y acercamientos a las piezas.",
-    "applications": [
-      "Packaging y presentación de joyería",
-      "Papelería corporativa",
-      "Uso digital y redes sociales"
-    ],
-    "team": [],
-    "organization": "",
-    "contact": {},
-    "products": [],
-    "events": [],
-    "sourceNote": "Elementos de identidad organizados a partir del Manual de Identidad de Accesorios Biofashion."
+    "theme": {
+      "background": "#091A16",
+      "accent": "#35A002",
+      "accent2": "#D54546",
+      "dot1": "rgba(53,160,2,.46)",
+      "dot2": "rgba(213,69,70,.36)",
+      "dot3": "rgba(128,85,166,.30)",
+      "dot4": "rgba(229,198,167,.28)",
+      "glow1": "rgba(53,160,2,.18)",
+      "glow2": "rgba(213,69,70,.14)"
+    }
   },
   {
     "id": "aqandia",
-    "number": "02",
     "name": "AQANDIA Biotech",
-    "shortName": "AQANDIA",
+    "logo": "logos/aqandia.webp",
+    "manual": "manuales/aqandia.webp",
     "category": "Biotecnología",
     "subtitle": "Biotech & Biomanufacturing",
-    "logo": "logos/aqandia.webp",
-    "brandColor": "#0B5D3B",
-    "essence": "Startup de biotecnología dedicada al desarrollo y producción de biomasa de cianobacterias y microalgas mediante sistemas de cultivo controlado, priorizando inocuidad, calidad y estandarización para su aprovechamiento y aplicación en diferentes sectores industriales.",
-    "value": "Transformar la biodiversidad microbiana andina en oportunidades para la bioeconomía mediante sistemas de cultivo controlado que permitan producir biomasa segura, estandarizada y trazable, impulsando su aprovechamiento sostenible.",
-    "palette": [
-      {
-        "name": "Verde profundo",
-        "hex": "#0B5D3B"
-      },
-      {
-        "name": "Verde corporativo",
-        "hex": "#16A085"
-      },
-      {
-        "name": "Verde menta",
-        "hex": "#A6E4C5"
-      },
-      {
-        "name": "Blanco cálido",
-        "hex": "#F7F9F5"
-      },
-      {
-        "name": "Grafito",
-        "hex": "#2E2E2E"
-      }
-    ],
-    "typography": [
-      {
-        "name": "Montserrat SemiBold",
-        "use": "Títulos y jerarquías"
-      },
-      {
-        "name": "Lato Regular",
-        "use": "Textos y descripciones"
-      },
-      {
-        "name": "Lato Italic",
-        "use": "Destacados y énfasis"
-      }
-    ],
-    "graphics": "Patrones, texturas y trazos inspirados en estructuras celulares, microorganismos y sistemas de cultivo controlado.",
-    "photography": "Fotografía científica y realista sobre investigación, biotecnología y cultivo de microalgas y cianobacterias.",
-    "applications": [
-      "Envases y etiquetas",
-      "Material corporativo",
-      "Aplicaciones institucionales"
-    ],
-    "team": [
-      {
-        "name": "Noelia Torres",
-        "role": "Representante indicada en el manual"
-      },
-      {
-        "name": "Diana Tocas",
-        "role": "Representante indicada en el manual"
-      }
-    ],
-    "organization": "",
-    "contact": {
-      "phone": "984 115 583"
-    },
-    "products": [],
-    "events": [],
-    "sourceNote": "Elementos de identidad organizados a partir del Manual de Identidad de AQANDIA Biotech."
+    "theme": {
+      "background": "#071A18",
+      "accent": "#16A085",
+      "accent2": "#A6E4C5",
+      "dot1": "rgba(22,160,133,.46)",
+      "dot2": "rgba(166,228,197,.34)",
+      "dot3": "rgba(11,93,59,.42)",
+      "dot4": "rgba(247,249,245,.22)",
+      "glow1": "rgba(22,160,133,.19)",
+      "glow2": "rgba(166,228,197,.12)"
+    }
   },
   {
     "id": "frutiplant",
-    "number": "03",
     "name": "FrutiPlant",
-    "shortName": "FRUTIPLANT",
+    "logo": "logos/frutiplant.webp",
+    "manual": "manuales/frutiplant.webp",
     "category": "Alimentos y bebidas",
     "subtitle": "Néctares y mermeladas naturales",
-    "logo": "logos/frutiplant.webp",
-    "brandColor": "#0B3A1D",
-    "essence": "Línea de néctares y mermeladas naturales con frutas y plantas medicinales andinas. El manual identifica como empresa responsable a Khuyay Kanthani Perú S.A.",
-    "value": "Aprovechar la riqueza andina de forma saludable, natural y consciente, mediante productos sin concentraciones químicas y colorantes artificiales, promoviendo la economía circular.",
-    "palette": [
-      {
-        "name": "Verde principal",
-        "hex": "#0B3A1D"
-      },
-      {
-        "name": "Verde secundario",
-        "hex": "#5BA645"
-      },
-      {
-        "name": "Naranja",
-        "hex": "#F57C00"
-      },
-      {
-        "name": "Amarillo",
-        "hex": "#FFD54F"
-      }
-    ],
-    "typography": [
-      {
-        "name": "Lettering original FrutiPlant",
-        "use": "Identificador principal de marca"
-      },
-      {
-        "name": "Montserrat",
-        "use": "Títulos y elementos destacados"
-      },
-      {
-        "name": "Lato",
-        "use": "Textos, descripciones y contenidos"
-      }
-    ],
-    "graphics": "Hojas, formas orgánicas, curvas y elementos inspirados en la naturaleza andina, las frutas y el origen natural de los productos.",
-    "photography": "Fotografía de producto real, ingredientes naturales, colores vivos y frescos y composiciones limpias.",
-    "applications": [
-      "Botellas y etiquetas",
-      "Envases de mermelada",
-      "Exhibidores y soportes de producto"
-    ],
-    "team": [
-      {
-        "name": "Jack Leysson Degaldillo Lázaro",
-        "role": "Representante indicado en el manual"
-      }
-    ],
-    "organization": "Khuyay Kanthani Perú S.A.",
-    "contact": {},
-    "products": [],
-    "events": [],
-    "sourceNote": "El manual muestra aplicaciones de producto; el catálogo comercial vigente todavía requiere confirmación del emprendimiento."
+    "theme": {
+      "background": "#101B12",
+      "accent": "#5BA645",
+      "accent2": "#F57C00",
+      "dot1": "rgba(91,166,69,.46)",
+      "dot2": "rgba(245,124,0,.38)",
+      "dot3": "rgba(255,213,79,.30)",
+      "dot4": "rgba(11,58,29,.46)",
+      "glow1": "rgba(91,166,69,.18)",
+      "glow2": "rgba(245,124,0,.15)"
+    }
   },
   {
     "id": "fruti-mix",
-    "number": "04",
     "name": "Fruti Mix",
-    "shortName": "FRUTI MIX",
+    "logo": "logos/fruti-mix.webp",
+    "manual": "manuales/fruti-mix.webp",
     "category": "Alimentos y bebidas",
     "subtitle": "Néctares naturales funcionales",
-    "logo": "logos/fruti-mix.webp",
-    "brandColor": "#D5006B",
-    "essence": "Fruti Mix es una línea de néctares naturales funcionales vinculada a Inversiones ASE E.I.R.L., empresa que produce y comercializa esta línea.",
-    "value": "Jugos naturales que nutren tu día. Producción y comercialización de néctares naturales funcionales.",
-    "palette": [
-      {
-        "name": "Magenta principal",
-        "hex": "#D5006B"
-      },
-      {
-        "name": "Verde principal",
-        "hex": "#6FB700"
-      },
-      {
-        "name": "Verde oscuro",
-        "hex": "#0F5A1F"
-      },
-      {
-        "name": "Amarillo acento",
-        "hex": "#FFC107"
-      },
-      {
-        "name": "Naranja acento",
-        "hex": "#FF7A00"
-      },
-      {
-        "name": "Crema fondo",
-        "hex": "#FFF8E6"
-      }
-    ],
-    "typography": [
-      {
-        "name": "Montserrat Bold",
-        "use": "Títulos y destacados"
-      },
-      {
-        "name": "Montserrat Regular",
-        "use": "Textos generales"
-      }
-    ],
-    "graphics": "Formas orgánicas, curvas dinámicas, motivos naturales y elementos gráficos redondeados.",
-    "photography": "Productos reales, frutas frescas y coloridas y un estilo natural y apetitoso.",
-    "applications": [
-      "Botellas y etiquetas",
-      "Caja de presentación",
-      "Publicaciones digitales y banner comercial"
-    ],
-    "team": [],
-    "organization": "Inversiones ASE E.I.R.L.",
-    "contact": {},
-    "products": [],
-    "events": [],
-    "sourceNote": "El manual distingue la marca corporativa Inversiones ASE E.I.R.L. de la línea comercial Fruti Mix."
+    "theme": {
+      "background": "#1B1019",
+      "accent": "#D5006B",
+      "accent2": "#6FB700",
+      "dot1": "rgba(213,0,107,.44)",
+      "dot2": "rgba(111,183,0,.40)",
+      "dot3": "rgba(255,193,7,.30)",
+      "dot4": "rgba(255,122,0,.28)",
+      "glow1": "rgba(213,0,107,.20)",
+      "glow2": "rgba(111,183,0,.15)"
+    }
   },
   {
     "id": "qinti",
-    "number": "05",
     "name": "QINTI Cerveza Artesanal",
-    "shortName": "QINTI",
+    "logo": "logos/qinti.webp",
+    "manual": "manuales/qinti.webp",
     "category": "Alimentos y bebidas",
     "subtitle": "Cerveza artesanal y bebidas",
-    "logo": "logos/qinti.webp",
-    "brandColor": "#E65100",
-    "essence": "Marca peruana de cerveza artesanal y bebidas que representa el trabajo local, la calidad y la pasión por ofrecer productos auténticos.",
-    "value": "Producción de cerveza artesanal y bebidas, con una identidad visual de alto contraste, carácter artesanal e inspiración andina.",
-    "palette": [
-      {
-        "name": "Naranja principal",
-        "hex": "#E65100"
-      },
-      {
-        "name": "Azul secundario",
-        "hex": "#0D1B2A"
-      },
-      {
-        "name": "Crema fondo",
-        "hex": "#F5E6D3"
-      },
-      {
-        "name": "Texto",
-        "hex": "#2B2B2B"
-      },
-      {
-        "name": "Marrón acento",
-        "hex": "#BB733E"
-      },
-      {
-        "name": "Beige complementario",
-        "hex": "#D9B990"
-      }
-    ],
-    "typography": [
-      {
-        "name": "Bebas Neue",
-        "use": "Titulares y destacados"
-      },
-      {
-        "name": "Lato",
-        "use": "Textos e información"
-      }
-    ],
-    "graphics": "Recursos gráficos vinculados a la actividad cervecera y elementos ilustrativos de inspiración andina. El logotipo original se mantiene sin modificaciones.",
-    "photography": "Estilo real, cercano y auténtico: personas, productos y trayectoria de la marca.",
-    "applications": [
-      "Botellas y etiquetas",
-      "Material comercial",
-      "Material para eventos y presentación de marca"
-    ],
-    "team": [
-      {
-        "name": "Adrián Becquer Camayo Vivas",
-        "role": "Representante indicado en el manual"
-      },
-      {
-        "name": "Becquer Camayo Lapa",
-        "role": "Socio / miembro indicado en el manual"
-      }
-    ],
-    "organization": "Camayo Agroindustria S.A.C.",
-    "contact": {
-      "phone": "964 718 901",
-      "whatsapp": "https://wa.me/51964718901",
-      "facebook": "https://facebook.com/share/1bwEijLakU/"
-    },
-    "products": [],
-    "events": [],
-    "sourceNote": "Los nombres y botellas visibles en el manual no se convierten automáticamente en un catálogo. El catálogo y la disponibilidad comercial deben confirmarse."
+    "theme": {
+      "background": "#11151B",
+      "accent": "#E65100",
+      "accent2": "#D9B990",
+      "dot1": "rgba(230,81,0,.45)",
+      "dot2": "rgba(217,185,144,.35)",
+      "dot3": "rgba(187,115,62,.34)",
+      "dot4": "rgba(245,230,211,.22)",
+      "glow1": "rgba(230,81,0,.19)",
+      "glow2": "rgba(187,115,62,.14)"
+    }
   }
 ]
