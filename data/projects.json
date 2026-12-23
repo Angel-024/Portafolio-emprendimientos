@@ -6,10 +6,10 @@
     "shortName": "BIOFASHION",
     "category": "Diseño y accesorios",
     "subtitle": "Joyería artesanal inspirada en la naturaleza",
-    "manual": "manuales/biofashion.webp",
-    "essence": "Accesorios Biofashion es una marca de joyería artesanal que crea piezas únicas inspiradas en la naturaleza, utilizando elementos como alas de mariposa encapsuladas en resina.",
-    "value": "Piezas artesanales con inspiración natural y una presentación visual ligada a la biodiversidad.",
-    "organization": "",
+    "logo": "logos/biofashion.webp",
+    "brandColor": "#155744",
+    "essence": "Marca de joyería artesanal que crea piezas únicas inspiradas en la naturaleza, utilizando elementos como alas de mariposa encapsuladas en resina.",
+    "value": "Piezas artesanales con inspiración natural y una presentación visual vinculada a la biodiversidad.",
     "palette": [
       {
         "name": "Verde profundo",
@@ -21,7 +21,7 @@
       },
       {
         "name": "Dorado",
-        "hex": "#D5A546"
+        "hex": "#D54546"
       },
       {
         "name": "Violeta",
@@ -35,29 +35,26 @@
     "typography": [
       {
         "name": "Lora",
-        "use": "Títulos y encabezados",
-        "sample": "Aa"
+        "use": "Títulos y encabezados"
       },
       {
         "name": "Lato",
-        "use": "Textos, descripciones y usos digitales",
-        "sample": "Aa"
+        "use": "Textos, descripciones y usos digitales"
       }
     ],
-    "graphics": "Alas de mariposa, formas orgánicas, hojas y recursos visuales inspirados en la naturaleza.",
-    "photography": "Fotografía de producto real, fondos neutros y naturales, acercamientos a las piezas y elementos orgánicos como flores y hojas.",
+    "graphics": "Alas de mariposa, hojas y formas orgánicas vinculadas a la naturaleza.",
+    "photography": "Fotografía de producto real, fondos neutros o naturales y acercamientos a las piezas.",
     "applications": [
       "Packaging y presentación de joyería",
       "Papelería corporativa",
       "Uso digital y redes sociales"
     ],
     "team": [],
+    "organization": "",
+    "contact": {},
     "products": [],
     "events": [],
-    "contact": {},
-    "location": "",
-    "sourceNote": "Descripción y sistema de identidad tomados del manual visual recibido. Los datos comerciales adicionales requieren confirmación.",
-    "status": "Identidad documentada"
+    "sourceNote": "Elementos de identidad organizados a partir del Manual de Identidad de Accesorios Biofashion."
   },
   {
     "id": "aqandia",
@@ -66,14 +63,14 @@
     "shortName": "AQANDIA",
     "category": "Biotecnología",
     "subtitle": "Biotech & Biomanufacturing",
-    "manual": "manuales/aqandia-biotech.webp",
-    "essence": "AQANDIA es una startup de biotecnología dedicada al desarrollo y producción de biomasa de cianobacterias y microalgas mediante sistemas de cultivo controlado, priorizando inocuidad, calidad y estandarización para su aprovechamiento y aplicación en diferentes sectores industriales.",
+    "logo": "logos/aqandia.webp",
+    "brandColor": "#0B5D3B",
+    "essence": "Startup de biotecnología dedicada al desarrollo y producción de biomasa de cianobacterias y microalgas mediante sistemas de cultivo controlado, priorizando inocuidad, calidad y estandarización para su aprovechamiento y aplicación en diferentes sectores industriales.",
     "value": "Transformar la biodiversidad microbiana andina en oportunidades para la bioeconomía mediante sistemas de cultivo controlado que permitan producir biomasa segura, estandarizada y trazable, impulsando su aprovechamiento sostenible.",
-    "organization": "",
     "palette": [
       {
         "name": "Verde profundo",
-        "hex": "#085D3B"
+        "hex": "#0B5D3B"
       },
       {
         "name": "Verde corporativo",
@@ -81,7 +78,7 @@
       },
       {
         "name": "Verde menta",
-        "hex": "#6AC4A5"
+        "hex": "#A6E4C5"
       },
       {
         "name": "Blanco cálido",
@@ -95,45 +92,41 @@
     "typography": [
       {
         "name": "Montserrat SemiBold",
-        "use": "Tipografía principal: títulos y jerarquías",
-        "sample": "Aa"
+        "use": "Títulos y jerarquías"
       },
       {
         "name": "Lato Regular",
-        "use": "Tipografía secundaria: textos y descripciones",
-        "sample": "Aa"
+        "use": "Textos y descripciones"
       },
       {
         "name": "Lato Italic",
-        "use": "Destacados y énfasis",
-        "sample": "Aa"
+        "use": "Destacados y énfasis"
       }
     ],
     "graphics": "Patrones, texturas y trazos inspirados en estructuras celulares, microorganismos y sistemas de cultivo controlado.",
-    "photography": "Fotografía científica y realista que transmite investigación, biotecnología y cultivo de microalgas y cianobacterias.",
+    "photography": "Fotografía científica y realista sobre investigación, biotecnología y cultivo de microalgas y cianobacterias.",
     "applications": [
       "Envases y etiquetas",
       "Material corporativo",
-      "Indumentaria y aplicaciones institucionales"
+      "Aplicaciones institucionales"
     ],
     "team": [
       {
         "name": "Noelia Torres",
-        "role": "Representante del equipo en el manual"
+        "role": "Representante indicada en el manual"
       },
       {
         "name": "Diana Tocas",
-        "role": "Representante del equipo en el manual"
+        "role": "Representante indicada en el manual"
       }
     ],
-    "products": [],
-    "events": [],
+    "organization": "",
     "contact": {
       "phone": "984 115 583"
     },
-    "location": "",
-    "sourceNote": "Descripción, propuesta de valor y sistema visual transcritos del manual recibido. No se han añadido productos ni certificaciones no documentados.",
-    "status": "Identidad documentada"
+    "products": [],
+    "events": [],
+    "sourceNote": "Elementos de identidad organizados a partir del Manual de Identidad de AQANDIA Biotech."
   },
   {
     "id": "frutiplant",
@@ -142,10 +135,10 @@
     "shortName": "FRUTIPLANT",
     "category": "Alimentos y bebidas",
     "subtitle": "Néctares y mermeladas naturales",
-    "manual": "manuales/frutiplant.webp",
-    "essence": "FrutiPlant se presenta como una línea de néctares y mermeladas naturales elaboradas con frutas y plantas medicinales andinas. El manual identifica como empresa responsable a Khuyay Kanthani Perú S.A.",
+    "logo": "logos/frutiplant.webp",
+    "brandColor": "#0B3A1D",
+    "essence": "Línea de néctares y mermeladas naturales con frutas y plantas medicinales andinas. El manual identifica como empresa responsable a Khuyay Kanthani Perú S.A.",
     "value": "Aprovechar la riqueza andina de forma saludable, natural y consciente, mediante productos sin concentraciones químicas y colorantes artificiales, promoviendo la economía circular.",
-    "organization": "Khuyay Kanthani Perú S.A.",
     "palette": [
       {
         "name": "Verde principal",
@@ -156,33 +149,30 @@
         "hex": "#5BA645"
       },
       {
-        "name": "Naranja energía",
+        "name": "Naranja",
         "hex": "#F57C00"
       },
       {
-        "name": "Amarillo frescura",
+        "name": "Amarillo",
         "hex": "#FFD54F"
       }
     ],
     "typography": [
       {
         "name": "Lettering original FrutiPlant",
-        "use": "Identificador principal de marca",
-        "sample": "FrutiPlant"
+        "use": "Identificador principal de marca"
       },
       {
         "name": "Montserrat",
-        "use": "Tipografía de apoyo para títulos",
-        "sample": "Aa"
+        "use": "Títulos y elementos destacados"
       },
       {
         "name": "Lato",
-        "use": "Textos, descripciones y contenidos",
-        "sample": "Aa"
+        "use": "Textos, descripciones y contenidos"
       }
     ],
     "graphics": "Hojas, formas orgánicas, curvas y elementos inspirados en la naturaleza andina, las frutas y el origen natural de los productos.",
-    "photography": "Fotografía real del producto, ingredientes naturales, colores vivos y frescos, con composiciones limpias.",
+    "photography": "Fotografía de producto real, ingredientes naturales, colores vivos y frescos y composiciones limpias.",
     "applications": [
       "Botellas y etiquetas",
       "Envases de mermelada",
@@ -194,29 +184,11 @@
         "role": "Representante indicado en el manual"
       }
     ],
-    "products": [
-      {
-        "name": "Latido Frutal",
-        "description": "Nombre de presentación mostrado en el manual; disponibilidad comercial por confirmar."
-      },
-      {
-        "name": "Esencia Andina",
-        "description": "Nombre de presentación mostrado en el manual; disponibilidad comercial por confirmar."
-      },
-      {
-        "name": "Vitalizador",
-        "description": "Nombre de presentación mostrado en el manual; disponibilidad comercial por confirmar."
-      },
-      {
-        "name": "Aliento Ancestral",
-        "description": "Nombre de presentación mostrado en el manual; disponibilidad comercial por confirmar."
-      }
-    ],
-    "events": [],
+    "organization": "Khuyay Kanthani Perú S.A.",
     "contact": {},
-    "location": "",
-    "sourceNote": "Los nombres de presentaciones se muestran tal como aparecen en las aplicaciones del manual; no se afirma que estén actualmente a la venta.",
-    "status": "Identidad documentada"
+    "products": [],
+    "events": [],
+    "sourceNote": "El manual muestra aplicaciones de producto; el catálogo comercial vigente todavía requiere confirmación del emprendimiento."
   },
   {
     "id": "fruti-mix",
@@ -225,10 +197,10 @@
     "shortName": "FRUTI MIX",
     "category": "Alimentos y bebidas",
     "subtitle": "Néctares naturales funcionales",
-    "manual": "manuales/fruti-mix.webp",
-    "essence": "Fruti Mix es la línea de néctares naturales funcionales vinculada a Inversiones ASE E.I.R.L., empresa que produce y comercializa estos productos.",
+    "logo": "logos/fruti-mix.webp",
+    "brandColor": "#D5006B",
+    "essence": "Fruti Mix es una línea de néctares naturales funcionales vinculada a Inversiones ASE E.I.R.L., empresa que produce y comercializa esta línea.",
     "value": "Jugos naturales que nutren tu día. Producción y comercialización de néctares naturales funcionales.",
-    "organization": "Inversiones ASE E.I.R.L.",
     "palette": [
       {
         "name": "Magenta principal",
@@ -258,29 +230,26 @@
     "typography": [
       {
         "name": "Montserrat Bold",
-        "use": "Títulos y destacados",
-        "sample": "Aa"
+        "use": "Títulos y destacados"
       },
       {
         "name": "Montserrat Regular",
-        "use": "Textos generales",
-        "sample": "Aa"
+        "use": "Textos generales"
       }
     ],
-    "graphics": "Formas orgánicas, curvas dinámicas, motivos naturales, elementos gráficos vinculados a frutas y recursos redondeados.",
-    "photography": "Productos reales, frutas frescas y coloridas, estilo natural y apetitoso, con fondos limpios y cálidos.",
+    "graphics": "Formas orgánicas, curvas dinámicas, motivos naturales y elementos gráficos redondeados.",
+    "photography": "Productos reales, frutas frescas y coloridas y un estilo natural y apetitoso.",
     "applications": [
       "Botellas y etiquetas",
       "Caja de presentación",
       "Publicaciones digitales y banner comercial"
     ],
     "team": [],
+    "organization": "Inversiones ASE E.I.R.L.",
+    "contact": {},
     "products": [],
     "events": [],
-    "contact": {},
-    "location": "",
-    "sourceNote": "El manual distingue la marca corporativa Inversiones ASE E.I.R.L. de la línea comercial Fruti Mix.",
-    "status": "Identidad documentada"
+    "sourceNote": "El manual distingue la marca corporativa Inversiones ASE E.I.R.L. de la línea comercial Fruti Mix."
   },
   {
     "id": "qinti",
@@ -289,10 +258,10 @@
     "shortName": "QINTI",
     "category": "Alimentos y bebidas",
     "subtitle": "Cerveza artesanal y bebidas",
-    "manual": "manuales/qinti.webp",
+    "logo": "logos/qinti.webp",
+    "brandColor": "#E65100",
     "essence": "Marca peruana de cerveza artesanal y bebidas que representa el trabajo local, la calidad y la pasión por ofrecer productos auténticos.",
-    "value": "Producción de cerveza artesanal y bebidas, con una identidad visual de alto contraste, carácter artesanal y reconocimiento comercial.",
-    "organization": "Camayo Agroindustria S.A.C.",
+    "value": "Producción de cerveza artesanal y bebidas, con una identidad visual de alto contraste, carácter artesanal e inspiración andina.",
     "palette": [
       {
         "name": "Naranja principal",
@@ -322,20 +291,18 @@
     "typography": [
       {
         "name": "Bebas Neue",
-        "use": "Titulares y destacados",
-        "sample": "Aa"
+        "use": "Titulares y destacados"
       },
       {
         "name": "Lato",
-        "use": "Textos e información",
-        "sample": "Aa"
+        "use": "Textos e información"
       }
     ],
-    "graphics": "Recursos gráficos vinculados a la actividad cervecera y elementos ilustrativos de inspiración andina; mantener intacto el logotipo original.",
-    "photography": "Estilo real, cercano y auténtico. Mostrar personas, productos y trayectoria de la marca.",
+    "graphics": "Recursos gráficos vinculados a la actividad cervecera y elementos ilustrativos de inspiración andina. El logotipo original se mantiene sin modificaciones.",
+    "photography": "Estilo real, cercano y auténtico: personas, productos y trayectoria de la marca.",
     "applications": [
       "Botellas y etiquetas",
-      "Aplicaciones comerciales",
+      "Material comercial",
       "Material para eventos y presentación de marca"
     ],
     "team": [
@@ -348,32 +315,14 @@
         "role": "Socio / miembro indicado en el manual"
       }
     ],
-    "products": [
-      {
-        "name": "Porter",
-        "description": "Variedad visible en las aplicaciones del manual; disponibilidad actual por confirmar."
-      },
-      {
-        "name": "Pale Ale",
-        "description": "Variedad visible en las aplicaciones del manual; disponibilidad actual por confirmar."
-      },
-      {
-        "name": "Sour",
-        "description": "Variedad visible en las aplicaciones del manual; disponibilidad actual por confirmar."
-      },
-      {
-        "name": "Sidra del Valle",
-        "description": "Presentación visible en las aplicaciones del manual; disponibilidad actual por confirmar."
-      }
-    ],
-    "events": [],
+    "organization": "Camayo Agroindustria S.A.C.",
     "contact": {
       "phone": "964 718 901",
       "whatsapp": "https://wa.me/51964718901",
       "facebook": "https://facebook.com/share/1bwEijLakU/"
     },
-    "location": "",
-    "sourceNote": "La variedad se toma de las etiquetas que aparecen en el manual; confirmar catálogo vigente antes de publicar disponibilidad o precios.",
-    "status": "Identidad documentada"
+    "products": [],
+    "events": [],
+    "sourceNote": "Los nombres y botellas visibles en el manual no se convierten automáticamente en un catálogo. El catálogo y la disponibilidad comercial deben confirmarse."
   }
 ]
